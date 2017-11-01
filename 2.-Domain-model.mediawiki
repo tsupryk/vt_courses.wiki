@@ -18,5 +18,5 @@ User can have multiple courses assigned to him.
 Each lesson has name, status, comments, likes.
 
 Lesson consists of: 
-    - content item;
-    - task (test, coding task, some other task);
+    - content item
+    - task (test, coding task, some other task)

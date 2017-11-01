@@ -1,15 +1,22 @@
-Course
- |--Theme 1
- |   |--SubTheme 1
+ |Course
+ |--Chapter 1
+ |   |--Theme 1
  |   |   |--Lesson 1
  |   |   |--Lesson 2
- |   |--SubTheme 2
+ |   |--Theme 2
  |       |--Lesson 1
  |       |--Lesson 2
- |--Theme 2
-     |--SubTheme 1
+ |--Chapter 2
+     |--Theme 1
      |   |--Lesson 1
      |   |--Lesson 2
-     |--SubTheme 2
+     |--Theme 2
          |--Lesson 1
          |--Lesson 2
+
+User can have multiple courses assigned to him.
+Each lesson has name, status, comments, likes.
+
+Lesson consists of: 
+    - content item;
+    - task (test, coding task, some other task);

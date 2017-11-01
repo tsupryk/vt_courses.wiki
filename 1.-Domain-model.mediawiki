@@ -20,14 +20,3 @@ Each lesson has name, status, comments, likes.
 Lesson consists of: 
 * content item
 * task (test, coding task, some other task)
-
-Content item:
-There will be two types of content in lectures: text and short video.
-* text will contain theory and small code examples
-* video will be from IDE and some presentations, with code examples running
-Each lecture will contain one or both text and small video.
-
-Task:
-* 1-3 questions (test)
-* coding task
-* other task

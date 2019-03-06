@@ -14,6 +14,10 @@
          |--Lesson 1
          |--Lesson 2
 
+User
+ |-- assignedCourses []
+ |--Course 2
+
 User can have multiple courses assigned to him.
 Each lesson has name, status, comments, likes.
 
